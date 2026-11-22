@@ -1,92 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- ============================================
-             Primary Meta Tags
-             ============================================ -->
-    <title>Ayman Rezk — Data Analyst | Power BI & Business Tools</title>
-    <meta name="title" content="Ayman Rezk — Data Analyst | Power BI & Business Tools">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ayman Rezk — Data Analyst | Power BI &amp; Business Tools</title>
+    <meta name="title" content="Ayman Rezk — Data Analyst | Power BI &amp; Business Tools">
     <meta name="description"
-        content="Ayman Rezk — Data Analyst specializing in Power BI dashboards, Excel analytics, and custom business tools with Google Apps Script & Google Sheets.">
+        content="Data analyst in Egypt who builds Power BI and Excel dashboards in 3–7 days. 4.8★ on Khamsat from 14 reviews. Clients in Saudi Arabia, Oman, Egypt and Norway. Free 15-minute consultation.">
     <meta name="keywords"
-        content="Data Analyst, Power BI, Excel, Google Apps Script, Google Sheets, Business Intelligence, Dashboard, Data Analysis, Alexandria Egypt">
+        content="Data Analyst, Power BI, Excel dashboards, Google Apps Script, Google Sheets, Khamsat, Arabic dashboards, Alexandria Egypt, محلل بيانات, داشبورد Power BI">
     <meta name="author" content="Ayman Rezk">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#1A1D24">
-    <meta name="language" content="English">
-    
-    <!-- ============================================
-             Canonical URL
-             ============================================ -->
+    <meta name="theme-color" content="#191B22">
     <link rel="canonical" href="https://aymanrezk2.github.io/data-portfolio/">
-    <!-- ============================================
-             Favicon (Professional SVG - AR monogram)
-             ============================================ -->
+
+    <!-- Apply saved theme and language before first paint (no flash) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                var l = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+                var d = document.documentElement;
+                if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+                if (l === 'ar') { d.setAttribute('lang', 'ar'); d.setAttribute('dir', 'rtl'); }
+            } catch (e) { }
+        })();
+    </script>
+
     <link rel="icon" type="image/svg+xml"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%239D4EDD'/%3E%3Cstop offset='100%25' stop-color='%2300F5D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='%231A1D24'/%3E%3Ctext x='50' y='68' font-family='Arial, sans-serif' font-size='52' font-weight='bold' fill='url(%23g)' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
-    
-    <!-- Apple Touch Icon -->
-    <link rel="apple-touch-icon" href="images/og-image.jpg">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/og-image.jpg">
-    
-    <!-- ============================================
-             Open Graph / Facebook / LinkedIn / WhatsApp
-             ============================================ -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Ayman Rezk — Data Analyst">
     <meta property="og:url" content="https://aymanrezk2.github.io/data-portfolio/">
-    <meta property="og:title" content="Ayman Rezk — Data Analyst | Power BI & Business Tools">
+    <meta property="og:title" content="Ayman Rezk — Power BI & Excel Dashboards for Your Business">
     <meta property="og:description"
-        content="Turning business data into tools that work — Power BI dashboards, Google Apps Script automation, and end-to-end analytics.">
+        content="Send me your spreadsheets. In 3–7 days you get a dashboard that answers your business questions. 4.8★ on Khamsat.">
     <meta property="og:image" content="https://aymanrezk2.github.io/data-portfolio/images/og-image.jpg">
-    <meta property="og:image:secure_url" content="https://aymanrezk2.github.io/data-portfolio/images/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image:width" content="1376">
+    <meta property="og:image:height" content="768">
     <meta property="og:image:alt" content="Ayman Rezk — Data Analyst Portfolio">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ar_EG">
-    
-    <!-- ============================================
-             Twitter / X Card
-             ============================================ -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://aymanrezk2.github.io/data-portfolio/">
-    <meta name="twitter:title" content="Ayman Rezk — Data Analyst | Power BI & Business Tools">
+    <meta name="twitter:title" content="Ayman Rezk — Power BI & Excel Dashboards for Your Business">
     <meta name="twitter:description"
-        content="Turning business data into tools that work — Power BI dashboards, Google Apps Script automation, and end-to-end analytics.">
+        content="Send me your spreadsheets. In 3–7 days you get a dashboard that answers your business questions. 4.8★ on Khamsat.">
     <meta name="twitter:image" content="https://aymanrezk2.github.io/data-portfolio/images/og-image.jpg">
-    <meta name="twitter:image:alt" content="Ayman Rezk — Data Analyst Portfolio">
-    
-    <!-- ============================================
-             Fonts
-             ============================================ -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-    
-    <!-- ============================================
-             Icons & External CSS
-             ============================================ -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
-    
-    <!-- ============================================
-             Custom CSS
-             ============================================ -->
     <link rel="stylesheet" href="style.css">
-    <!-- ============================================
-             Structured Data — Person (JSON-LD)
-             ============================================ -->
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -94,931 +66,774 @@
         "name": "Ayman Rezk",
         "jobTitle": "Data Analyst",
         "url": "https://aymanrezk2.github.io/data-portfolio/",
-        "image": "https://aymanrezk2.github.io/data-portfolio/images/og-image.jpg",
+        "image": "https://aymanrezk2.github.io/data-portfolio/images/me.jpeg",
         "email": "aymanrizk83@gmail.com",
         "telephone": "+201279496786",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Alexandria",
-            "addressCountry": "Egypt"
-        },
+        "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
+        "alumniOf": "Alexandria University",
         "sameAs": [
+            "https://khamsat.com/user/ayman_rezk",
             "https://github.com/AymanRezk2",
             "https://www.linkedin.com/in/aymanrezk",
             "https://www.tiktok.com/@_ayman_rezk"
         ],
-        "knowsAbout": [
-            "Data Analysis",
-            "Power BI",
-            "Excel",
-            "Google Apps Script",
-            "Google Sheets",
-            "Python",
-            "SQL"
-        ]
+        "knowsAbout": ["Power BI", "Excel", "Data Analysis", "Google Apps Script", "SQL", "Python"]
     }
     </script>
-    <!-- ============================================
-             Structured Data — ContactPage (JSON-LD)
-             ============================================ -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "ContactPage",
-        "name": "Contact Ayman Rezk",
-        "url": "https://aymanrezk2.github.io/data-portfolio/#contact",
-        "mainEntity": {
-            "@type": "Person",
-            "name": "Ayman Rezk",
-            "email": "aymanrizk83@gmail.com",
-            "telephone": "+201279496786"
-        }
+        "@type": "ProfessionalService",
+        "name": "Ayman Rezk — Dashboards & Data Analysis",
+        "url": "https://aymanrezk2.github.io/data-portfolio/",
+        "areaServed": ["Saudi Arabia", "Oman", "Egypt", "Norway"],
+        "availableLanguage": ["Arabic", "English"],
+        "provider": { "@type": "Person", "name": "Ayman Rezk" },
+        "makesOffer": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Power BI & Excel dashboards" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "End-to-end data analysis" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Sheets & Apps Script automation" } }
+        ]
     }
     </script>
-    <!-- ============================================
-             Structured Data — Website (JSON-LD)
-             ============================================ -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "Ayman Rezk Portfolio",
-            "url": "https://aymanrezk2.github.io/data-portfolio/",
-            "description": "Portfolio of Ayman Rezk — Data Analyst specializing in Power BI, Excel, and Google Apps Script.",
-            "author": {
-                "@type": "Person",
-                "name": "Ayman Rezk"
-            },
-            "inLanguage": ["en", "ar"]
-        }
-        </script>
 </head>
 
-<body data-theme="dark">
-    <!-- Preloader -->
-    <div id="preloader" aria-hidden="true">
-        <div class="spinner"></div>
-    </div>
+<body>
+    <a class="skip" href="#work" data-i18n="skip">Skip to work</a>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="scroll-bar" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <nav aria-label="Main navigation">
-        <div class="nav-container">
-            <a href="#hero" class="logo" aria-label="Ayman Rezk Home">Ayman Rezk</a>
-            <ul class="nav-links">
-                <li><a href="#hero" data-i18n="nav.home">Home</a></li>
-                <li><a href="#about" data-i18n="nav.about">About</a></li>
-                <li><a href="#services" data-i18n="nav.services">Services</a></li>
-                <li><a href="#powerbi-projects" data-i18n="nav.projects">Projects</a></li>
-                <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
-                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-            </ul>
-            <div class="nav-controls">
-                <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
-                    <i class="fas fa-globe" aria-hidden="true"></i>
-                    <span id="lang-label">AR</span>
+    <!-- ===================== Navigation ===================== -->
+    <header class="nav" id="nav">
+        <div class="wrap nav-in">
+            <a href="#top" class="brand" aria-label="Ayman Rezk">
+                <span class="brand-mark"><img src="images/logo.jpg" alt="" aria-hidden="true" width="38" height="38"></span>
+                <span class="brand-name">Ayman Rezk</span>
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Main">
+                <a href="#work" data-i18n="nav.work">Work</a>
+                <a href="#services" data-i18n="nav.services">Services</a>
+                <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            </nav>
+            <div class="nav-tools">
+                <button class="icon-btn" id="lang-toggle" type="button" aria-label="Switch language">
+                    <i class="fas fa-globe" aria-hidden="true"></i><span id="lang-label">AR</span>
                 </button>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light theme">
-                    <i class="fas fa-moon" id="theme-icon"></i>
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+                    <i class="fas fa-moon" id="theme-icon" aria-hidden="true"></i>
                 </button>
-                <button class="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false">
-                    <i class="fas fa-bars"></i>
+                <a class="btn btn-primary btn-sm nav-cta" href="#contact" data-i18n="nav.cta">Start a project</a>
+                <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="nav-links">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
-        <ul class="mobile-nav-links">
-            <li><a href="#hero" data-i18n="nav.home">Home</a></li>
-            <li><a href="#about" data-i18n="nav.about">About</a></li>
-            <li><a href="#services" data-i18n="nav.services">Services</a></li>
-            <li><a href="#powerbi-projects" data-i18n="nav.projects">Projects</a></li>
-            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
-            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-        </ul>
-    </nav>
+    </header>
 
     <main>
-        <!-- =========================
-             Hero Section (Simplified)
-             ========================= -->
-        <section id="hero" class="hero">
-            <div class="hero-content">
-                <h1 class="hero-title" data-i18n="hero.title">Hi, I'm Ayman Rezk.</h1>
-                <p class="hero-subtitle" data-i18n-html="hero.subtitle">
-                    I turn messy business data into <span class="highlight-cyan">tools that actually work</span>
-                    — so every decision you make is backed by <span class="highlight-cyan">real data, not guesses</span>
-                </p>
-                <p class="hero-description" data-i18n-html="hero.description">
-                    Data Analyst specializing in <strong>Power BI dashboards</strong> and
-                    <strong>custom business tools</strong> — every solution is tailored to your business,
-                    not a generic template.
-                </p>
-                <div class="cta-buttons">
-                    <a href="#powerbi-projects" class="btn btn-primary" data-i18n="hero.ctaPrimary">
-                        <i class="fas fa-chart-line"></i> See My Dashboards
+        <!-- ===================== Hero ===================== -->
+        <section class="hero" id="top">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <div class="hero-badge">
+                        <img src="images/me1.jpg" alt="" width="40" height="40">
+                        <div class="hero-identity">
+                            <p class="hero-greeting" data-i18n="hero.greeting">Hi, I'm Ayman Rezk.</p>
+                            <p class="hero-role" data-i18n="hero.role">Data Analyst</p>
+                        </div>
+                    </div>
+                    <h1 class="hero-title" data-i18n-html="hero.title">
+                        From Scattered Data to <span class="highlight-cyan">Smarter Business Solutions.</span>
+                    </h1>
+                    
+
+                    <p class="hero-description" data-i18n-html="hero.description">
+                        Power BI · Excel · Google Sheets automation — <strong>built around your business, never a template</strong>.
+                    </p>
+                    <div class="hero-cta">
+                        <a class="btn btn-primary btn-lg" id="hero-wa" target="_blank" rel="noopener"
+                            href="https://wa.me/201279496786?text=Hi%20Ayman%2C%20I%27d%20like%20to%20discuss%20a%20data%20project">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i><span data-i18n="hero.cta1">Start on WhatsApp</span>
+                        </a>
+                        <a class="btn btn-ghost btn-lg" href="#contact" data-i18n="hero.cta2">Describe your project</a>
+                    </div>
+                    <p class="hero-note"><i class="fas fa-bolt" aria-hidden="true"></i>
+                        <span data-i18n="hero.note">Free 15-minute consultation.</span></p>
+                </div>
+            </div>
+
+            <div class="wrap">
+                <ul class="trust" aria-label="Proof">
+                    <li>
+                        <a href="https://khamsat.com/user/ayman_rezk/reviews" target="_blank" rel="noopener">
+                            <b class="trust-n"><i class="fas fa-star" aria-hidden="true"></i> 4.8</b>
+                            <span data-i18n="trust.rating">on Khamsat, 14 reviews</span>
+                        </a>
+                    </li>
+                    <li>
+                        <b class="trust-n">5.0</b>
+                        <span data-i18n="trust.recent">rating over the last 6 months</span>
+                    </li>
+                    <li>
+                        <b class="trust-n">100%</b>
+                        <span data-i18n="trust.complete">of Khamsat orders completed</span>
+                    </li>
+                    <li class="trust-countries">
+                        <b class="trust-n" data-i18n="trust.cn">4 countries</b>
+                        <span data-i18n="trust.cl">Saudi Arabia, Oman, Egypt, Norway</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===================== Work ===================== -->
+        <section class="sec" id="work">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2 data-i18n="work.title">Recent dashboards</h2>
+                    <p data-i18n="work.sub">Click any dashboard to see every page. Most of them come with the file, so you can open it and inspect how it was built.</p>
+                </div>
+
+                <div class="filters" role="group" aria-label="Filter dashboards">
+                    <button type="button" class="chip is-on" data-filter="all" aria-pressed="true" data-i18n="f.all">All</button>
+                    <button type="button" class="chip" data-filter="powerbi" aria-pressed="false">Power BI</button>
+                    <button type="button" class="chip" data-filter="excel" aria-pressed="false">Excel</button>
+                    <button type="button" class="chip" data-filter="arabic" aria-pressed="false" data-i18n="f.ar">Arabic (RTL)</button>
+                </div>
+
+                <div class="proj-grid" id="proj-grid">
+
+                    <!-- Lead project -->
+                    <article class="proj proj-lead" data-tags="powerbi arabic"
+                        data-gallery="assets/projects/task-tracking/p1.jpg|assets/projects/task-tracking/p2.jpg|assets/projects/task-tracking/p3.jpg|assets/projects/task-tracking/cover.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View all pages">
+                            <img src="assets/projects/task-tracking/p1.jpg" alt="Task execution dashboard in Arabic, with delay and completion KPIs" loading="lazy">
+                            <span class="proj-pages" data-i18n="p.pages4">4 pages</span>
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p1.t">Task execution monitoring</h3>
+                            <p data-i18n="p1.d">A three-page Arabic report for a team tracking 80 tasks: what is late, who owns it, and how far time estimates drift from reality.</p>
+                            <ul class="facts">
+                                <li data-i18n="p1.f1">80 tasks tracked</li>
+                                <li data-i18n="p1.f2">63% completion</li>
+                                <li data-i18n="p1.f3">47% planning accuracy</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view">View pages</button>
+                                <a class="btn-link" href="assets/projects/task-tracking/Task_Execution_Monitoring.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi"
+                        data-gallery="assets/projects/portfolio-health/cover.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View dashboard">
+                            <img src="assets/projects/portfolio-health/cover.jpg" alt="Project portfolio health dashboard with status donut and facility attention rate" loading="lazy">
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p2.t">Project portfolio health</h3>
+                            <p data-i18n="p2.d">25 projects across 8 health facilities: status, risk and completion, and which facility needs management attention first.</p>
+                            <ul class="facts">
+                                <li data-i18n="p2.f1">25 projects</li>
+                                <li data-i18n="p2.f2">64% portfolio health</li>
+                                <li data-i18n="p2.f3">7 delayed</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view1">View dashboard</button>
+                                <a class="btn-link" href="assets/projects/portfolio-health/Project_Portfolio_Health.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi arabic"
+                        data-gallery="assets/projects/inventory/cover.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View dashboard">
+                            <img src="assets/projects/inventory/cover.jpg" alt="Arabic inventory and expiry dashboard" loading="lazy">
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p3.t">Inventory and expiry control</h3>
+                            <p data-i18n="p3.d">Stock, minimum levels and expiry dates for 25 product lines in Arabic. It flags critical, low and near-expiry items by location.</p>
+                            <ul class="facts">
+                                <li data-i18n="p3.f1">625 units</li>
+                                <li data-i18n="p3.f2">7 critical items</li>
+                                <li data-i18n="p3.f3">3 near expiry</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view1">View dashboard</button>
+                                <a class="btn-link" href="assets/projects/inventory/Inventory_Expiry_Dashboard.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi"
+                        data-gallery="assets/projects/everest/p1.jpg|assets/projects/everest/p2.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View all pages">
+                            <img src="assets/projects/everest/p1.jpg" alt="Everest Group financial performance dashboard" loading="lazy">
+                            <span class="proj-pages" data-i18n="p.pages2">2 pages</span>
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p4.t">Everest Group financials</h3>
+                            <p data-i18n="p4.d">Cleaned 36K rows of financial data in Python, then built a two-page report: profit by company and cost center, year-over-year growth and yearly trends.</p>
+                            <ul class="facts">
+                                <li data-i18n="p4.f1">362.74M in sales</li>
+                                <li data-i18n="p4.f2">+23.6% sales growth</li>
+                                <li data-i18n="p4.f3">124.67M gross profit</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view">View pages</button>
+                                <a class="btn-link" href="assets/projects/everest/Everest_Group_Financial_Analytics.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="excel"
+                        data-gallery="assets/projects/superstore/summary.jpg|assets/projects/superstore/products.jpg|assets/projects/superstore/market.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View all pages">
+                            <img src="assets/projects/superstore/summary.jpg" alt="Superstore Excel dashboard summary page" loading="lazy">
+                            <span class="proj-pages" data-i18n="p.pages3">3 pages</span>
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p5.t">Superstore in Excel</h3>
+                            <p data-i18n="p5.d">A three-page Excel dashboard on sales, profit, geography and customer segments. It shows which products drag profit down and which states to grow.</p>
+                            <ul class="facts">
+                                <li data-i18n="p5.f1">$2.3M in sales</li>
+                                <li data-i18n="p5.f2">12.47% net margin</li>
+                                <li data-i18n="p5.f3">5,009 orders</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view">View pages</button>
+                                <a class="btn-link" href="assets/projects/superstore/Superstore_Dashboard.xlsx" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.xlsx">Download Excel</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi"
+                        data-gallery="assets/projects/supermarket/cover.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View dashboard">
+                            <img src="assets/projects/supermarket/cover.jpg" alt="Supermarket sales dashboard" loading="lazy">
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p6.t">Supermarket sales</h3>
+                            <p data-i18n="p6.d">Three branches over three months: sales, gross income, ratings, payment mix and peak hours, with a written analysis and customer clustering (sample dataset).</p>
+                            <ul class="facts">
+                                <li data-i18n="p6.f1">3 branches</li>
+                                <li data-i18n="p6.f2">323K in sales</li>
+                                <li data-i18n="p6.f3">Customer clusters</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view1">View dashboard</button>
+                                <a class="btn-link" href="assets/projects/supermarket/Supermarket_Sales.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi"
+                        data-gallery="assets/projects/perfume/cover.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View dashboard">
+                            <img src="assets/projects/perfume/cover.jpg" alt="Perfume sales on Noon dashboard" loading="lazy">
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p7.t">Perfume sales on Noon</h3>
+                            <p data-i18n="p7.d">Perfume listings on Noon: pricing, brands, departments, scents and how much discounts cut the average price.</p>
+                            <ul class="facts">
+                                <li data-i18n="p7.f1">$331 average list price</li>
+                                <li data-i18n="p7.f2">$153 after discount</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view1">View dashboard</button>
+                                <a class="btn-link" href="assets/projects/perfume/Perfume_Sales_Dashboard.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi"
+                        data-gallery="assets/projects/sales-overview/p1.jpg|assets/projects/sales-overview/p2.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View all pages">
+                            <img src="assets/projects/sales-overview/p1.jpg" alt="Sales overview dashboard summary page" loading="lazy">
+                            <span class="proj-pages" data-i18n="p.pages2">2 pages</span>
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p8.t">Sales overview</h3>
+                            <p data-i18n="p8.d">An executive summary with KPIs, regional performance and monthly trends, plus a details page with filters. Built on a synthetic dataset.</p>
+                            <ul class="facts">
+                                <li data-i18n="p8.f1">$13.26M in sales</li>
+                                <li data-i18n="p8.f2">252K units</li>
+                                <li data-i18n="p8.f3">960 products</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view">View pages</button>
+                                <a class="btn-link" href="assets/projects/sales-overview/Sales_Overview_Dashboard.pbix" download><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="p.pbix">Download PBIX</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj" data-tags="powerbi"
+                        data-gallery="assets/projects/zoocasa/cover.jpg">
+                        <button class="proj-shot" type="button" data-open aria-label="View dashboard">
+                            <img src="assets/projects/zoocasa/cover.jpg" alt="Zoocasa houses real estate dashboard" loading="lazy">
+                        </button>
+                        <div class="proj-body">
+                            <h3 data-i18n="p9.t">Zoocasa houses</h3>
+                            <p data-i18n="p9.d">Property listings by type, age, size, garage and levels, with bathroom and bedroom filters.</p>
+                            <ul class="facts">
+                                <li data-i18n="p9.f1">2.13M average price</li>
+                                <li data-i18n="p9.f2">99K to 32M range</li>
+                            </ul>
+                            <div class="proj-actions">
+                                <button type="button" class="btn btn-ghost btn-sm" data-open data-i18n="p.view1">View dashboard</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <aside class="callout">
+                    <p data-i18n="work.cta">Have data like this sitting in a spreadsheet? Tell me what you want to see in it.</p>
+                    <a class="btn btn-primary" href="#contact" data-i18n="work.cta.btn">Describe your project</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ===================== Services ===================== -->
+        <section class="sec" id="services">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2 data-i18n="svc.title">What I can build for you</h2>
+                    <p data-i18n="svc.sub">Every project starts from your questions, not a template. You get the working file, a walkthrough call and short documentation.</p>
+                </div>
+                <div class="svc-grid">
+                    <article class="svc svc-main">
+                        <div class="svc-ico"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+                        <h3 data-i18n="svc1.t">Power BI and Excel dashboards</h3>
+                        <p data-i18n="svc1.d">Interactive dashboards with KPIs, filters and drill-down that turn raw data into answers. Built in Power BI or Excel, in Arabic or English.</p>
+                        <ul class="ticks">
+                            <li data-i18n="svc1.l1">Delivered in 3–7 days</li>
+                            <li data-i18n="svc1.l2">Your file, not a locked report</li>
+                            <li data-i18n="svc1.l3">Walkthrough call included</li>
+                        </ul>
+                        <a class="btn btn-primary" href="#contact" data-pick="dashboard" data-i18n="svc.order">Order this</a>
+                    </article>
+                    <article class="svc">
+                        <div class="svc-ico"><i class="fas fa-database" aria-hidden="true"></i></div>
+                        <h3 data-i18n="svc2.t">End-to-end data analysis</h3>
+                        <p data-i18n="svc2.d">Data cleaning, exploratory analysis and a report with recommendations your team can act on, using Python, SQL and Excel.</p>
+                        <ul class="ticks">
+                            <li data-i18n="svc2.l1">Clean, validated data</li>
+                            <li data-i18n="svc2.l2">Findings in plain language</li>
+                            <li data-i18n="svc2.l3">Clear next steps</li>
+                        </ul>
+                        <a class="btn btn-ghost" href="#contact" data-pick="analysis" data-i18n="svc.order">Order this</a>
+                    </article>
+                    <article class="svc">
+                        <div class="svc-ico"><i class="fas fa-cogs" aria-hidden="true"></i></div>
+                        <h3 data-i18n="svc3.t">Custom Business Systems</h3>
+                        <p data-i18n="svc3.d">Built around your workflow, I create practical systems to organize data, automate repetitive work, and simplify employee and administrator workflows. Every business works differently. I can customize the system to match your specific workflow, operational requirements, and existing data—and evolve it as your business grows.</p>
+                        <ul class="ticks">
+                            <!-- <li data-i18n="svc3.l1">Google Forms — Structured data collection</li> -->
+                            <li data-i18n="svc3.l2">Google Sheets — Data management and organization</li>
+                            <li data-i18n="svc3.l3">Apps Script — Automation, business logic and interactive web apps</li>
+                        </ul>
+                        <div class="svc-actions">
+                            <a class="btn btn-primary btn-sm" href="https://script.google.com/macros/s/AKfycbwOQtVYNh_MG4C6ika0ARJYBzbCwjx6Pl7pQaDEuPZoKr8d_MJSTEF8nGy0IcUmTADGWA/exec" target="_blank" rel="noopener noreferrer">
+                                <span data-i18n="svc3.demo">Invoice Portal</span>
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <a class="btn btn-ghost btn-sm" href="#contact" data-pick="automation" data-i18n="svc.order">Order this</a>
+                        </div>
+                    </article>
+                </div>
+
+                <ol class="steps" aria-label="How a project runs">
+                    <li>
+                        <h3 data-i18n="st1.t">Discovery call</h3>
+                        <p data-i18n="st1.d">We go through your business, your data and the decisions you need to make.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="st2.t">Data audit</h3>
+                        <p data-i18n="st2.d">I clean and check your data, or tell you honestly if it is not ready yet.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="st3.t">Build with checkpoints</h3>
+                        <p data-i18n="st3.d">You review the work at every stage, so changes happen early and cost less.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="st4.t">Handoff</h3>
+                        <p data-i18n="st4.d">You receive the file, a walkthrough session and documentation to keep.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===================== Reviews ===================== -->
+        <section class="sec" id="reviews">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2 data-i18n="rev.title">What clients say</h2>
+                    <p data-i18n="rev.sub">Real reviews from Khamsat, in the clients' own words. Original Arabic text is shown first.</p>
+                </div>
+
+                <div class="khamsat">
+                    <div class="khamsat-score">
+                        <b>4.8</b>
+                        <span class="stars" aria-hidden="true">★★★★★</span>
+                        <small data-i18n="rev.count">14 reviews since July 2024</small>
+                    </div>
+                    <dl class="khamsat-stats">
+                        <div><dt data-i18n="rev.s1">Last 6 months</dt><dd>5.0</dd></div>
+                        <div><dt data-i18n="rev.s2">Orders completed</dt><dd>100%</dd></div>
+                        <div><dt data-i18n="rev.s3">Average reply time</dt><dd data-i18n="rev.s3v">7 min</dd></div>
+                    </dl>
+                    <a class="btn btn-ghost" href="https://khamsat.com/user/ayman_rezk/reviews" target="_blank" rel="noopener">
+                        <span data-i18n="rev.all">Read all reviews on Khamsat</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
                     </a>
-                    <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaSecondary">
-                        <i class="fas fa-envelope"></i> Get In Touch
-                    </a>
+                </div>
+
+                <div class="quotes">
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">الف شكرا ع سرعة تحضير المشروع ع دقة العمل، مبدع جدا وعمله احترافي وفاهم جدا خطير وفنان تستاهل الف نجمه</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q1">Thank you for the fast turnaround and the accuracy. Very creative, professional and understood the job completely. You deserve a thousand stars.</p>
+                        <figcaption><span class="av">M</span> Maryam A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">أيمن ما شاء الله عليك قدرت تحول البيانات إلى لوحة واضحة واحترافية. هذا هو الشغل اللي نعتمد عليه. استمر يا مبدع</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q2">Ayman, you turned the data into a clear, professional dashboard. This is the work we rely on. Keep going.</p>
+                        <figcaption><span class="av">E</span> Eissa A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">انسان رائع وسريع بالتعامل , وان شاء الله ماهي اخر مره اتعامل معه , انصح الجميع يجرب وماراح يندم ان شاء الله , شكرا كثير استاذ ايمن على الخدمة</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q3">A great person and quick to work with. This won't be the last time I work with him. I recommend everyone try him and nobody will regret it.</p>
+                        <figcaption><span class="av">R</span> Riyad A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">استاذ أيمن انت انسان خلوق و مهتم بعملك. مرن في التعديلات و يسمع لطلبات العميل ولا يمل. كما أنه يقترح عليك أفكار مفيده . بإذن الله هذا ليس اخر تعامل</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q4">Respectful and cares about his work. Flexible with revisions, listens to the client without getting tired, and suggests useful ideas. This won't be our last project.</p>
+                        <figcaption><span class="av">B</span> Bishoy Y.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">شغل ممتاز ودقيق وسريع بالتنفيذ! ألف شكر</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q5">Excellent, accurate work, delivered fast. Thank you.</p>
+                        <figcaption><span class="av">S</span> Sara A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">ماشاءالله سرعة وفهم وكل حاجة كانت مثالية وفوقها شكرا مرة</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q6">Fast and understanding. Everything was perfect and then some. Thanks again.</p>
+                        <figcaption><span class="av">N</span> Noor M.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">متعاون وسريع بالانجاز ومبدع</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q7">Cooperative, quick to deliver and creative.</p>
+                        <figcaption><span class="av">A</span> Abdulaziz A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">عمل احترافي وفي وقت قياسي</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q8">Professional work in record time.</p>
+                        <figcaption><span class="av">A</span> Ammar A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">كان تنسيق الشكل في وقت قياسي</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q9">The layout and formatting were done in record time.</p>
+                        <figcaption><span class="av">T</span> Tagreed A.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">متعاون جداً</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q10">Very cooperative.</p>
+                        <figcaption><span class="av">O</span> Omar B.</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote lang="ar" dir="rtl">ممتاز جدا</blockquote>
+                        <p class="quote-en" data-en-only data-i18n="q11">Excellent.</p>
+                        <figcaption><span class="av">A</span> Aljazy A.</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
 
-        <!-- =========================
-             Featured Work Section
-             ========================= -->
-        <section id="featured" class="section featured-section">
-            <h2 class="section-title" data-i18n="featured.title">Featured Work</h2>
-            <div class="featured-card">
-                <div class="featured-image">
-                    <img src="images/NeuroWheel_cover.jpg" alt="NeuroWheel Brain-Computer Interface Project" loading="lazy">
-                </div>
-                <div class="featured-content">
-                    <span class="featured-badge" data-i18n="featured.badge">🏆 Top 1 Project — DEPI</span>
-                    <h3 data-i18n="featured.heading">NeuroWheel — Brain-Controlled Wheelchair</h3>
-                    <p data-i18n-html="featured.description">
-                        Built a Brain-Computer Interface (BCI) system using <strong>EEG signals + Deep Learning</strong>
-                        that achieved <strong>90% accuracy</strong> in detecting brain signal patterns. Ranked
-                        <strong>#1 in company track</strong> and received a monetary award.
-                    </p>
-                    <div class="featured-tags">
-                        <span>Python</span>
-                        <span>TensorFlow</span>
-                        <span>Scikit-learn</span>
-                        <span>EEG</span>
-                        <span>Deep Learning</span>
-                    </div>
-                    <a href="https://github.com/AymanRezk2/BCI-Intent-Detection" target="_blank" rel="noopener"
-                        class="btn btn-primary" data-i18n="featured.cta">
-                        <i class="fab fa-github"></i> View on GitHub
-                    </a>
-                </div>
-            </div>
-        </section>
-        
-        <!-- =========================
-             About Section
-             ========================= -->
-        <section id="about" class="section">
-            <h2 class="section-title" data-i18n="about.title">About Me</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="images/me.jpeg" alt="Ayman Rezk — Data Analyst" class="profile-image" loading="lazy">
+        <!-- ===================== About ===================== -->
+        <section class="sec" id="about">
+            <div class="wrap about">
+                <div class="about-photo">
+                    <img src="images/me.jpeg" alt="Ayman Rezk" loading="lazy" width="520" height="640">
                 </div>
                 <div class="about-text">
-                    <p data-i18n="about.p1">
-                        I'm Ayman Rezk, a data analyst who transforms messy, scattered data into actionable insights.
-                        I focus on uncovering hidden opportunities, clarifying risks, and delivering insights that truly
-                        impact business decisions.
-                    </p>
-                    <p data-i18n="about.p2">
-                        I've worked across end-to-end analytics: cleaning data, exploring patterns, building dashboards,
-                        and creating clear stories that non-technical stakeholders can trust and act upon.
-                    </p>
-                    <p data-i18n="about.p3">
-                        My work isn't just about numbers — it's about honesty, accuracy, and delivering value I'm proud
-                        of before it reaches the client.
-                        </p>
-                </div>
-            </div>
-            <div class="stats-container">
-                <div class="stat-card">
-                    <div class="stat-number">2.5+</div>
-                    <div class="stat-label" data-i18n="stats.years">Years in Data Analytics</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">15+</div>
-                    <div class="stat-label" data-i18n="stats.clients">Happy Clients</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">40+</div>
-                    <div class="stat-label" data-i18n="stats.projects">Dashboards & Analyses</div>
-                    </div>
-                    <div class="stat-card">
-                    <div class="stat-number">66</div>
-                    <div class="stat-label" data-i18n="stats.students">Students Mentored</div>
-                    </div>
-                    <div class="stat-card">
-                    <div class="stat-number">87%</div>
-                    <div class="stat-label" data-i18n="stats.automation">Manual Work Reduced</div>
-                    </div>
-            </div>
-        </section>
+                    <h2 data-i18n="about.title">Hi, I'm Ayman. I turn spreadsheets into decisions.</h2>
+                    <p data-i18n="about.p1">I'm a data analyst in Alexandria, Egypt. I take exports and messy spreadsheets and build dashboards that a manager can read in a minute and trust.</p>
+                    <p data-i18n="about.p2">Since 2024 I've worked with clients in Saudi Arabia, Oman, Egypt and Norway. I graduated in Data Science from Alexandria University, and my brain-controlled wheelchair project ranked first in the company track of the Digital Egypt Pioneers program.</p>
+                    <p data-i18n="about.p3">I care about accuracy more than speed, and I'll tell you early if your data can't answer the question you're asking.</p>
 
-        <!-- =========================
-             Services Section
-             ========================= -->
-        <section id="services" class="section">
-            <h2 class="section-title" data-i18n="services.title">Services I Offer</h2>
+                    <dl class="stats">
+                        <div><dt data-i18n="stats.1">dashboards and analyses</dt><dd data-count="40" data-suffix="+">40+</dd></div>
+                        <div><dt data-i18n="stats.2">clients across 4 countries</dt><dd data-count="15" data-suffix="+">15+</dd></div>
+                        <div><dt data-i18n="stats.3">students trained through the DEPI scholarship</dt><dd data-count="100" data-suffix="+">100+</dd></div>
+                        <div><dt data-i18n="stats.4">less manual work in a payroll review</dt><dd data-count="87" data-suffix="%">87%</dd></div>
+                    </dl>
 
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
-                    <h3 class="service-title" data-i18n="services.s1.title">Power BI & Excel Dashboards</h3>
-                    <p class="service-description" data-i18n-html="services.s1.desc">
-                        Interactive dashboards that turn your raw data into clear KPIs and visual insights —
-                        built in <strong>Power BI</strong> or <strong>Excel</strong>, designed around
-                        <strong>your business questions</strong>, not generic templates.
-                        <br><br>
-                        <span class="service-highlight">Delivered in 3–7 days</span>
-                    </p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-database"></i></div>
-                    <h3 class="service-title" data-i18n="services.s2.title">End-to-End Data Analysis</h3>
-                    <p class="service-description" data-i18n-html="services.s2.desc">
-                        Full analytics pipeline — from <strong>data cleaning & preprocessing</strong>,
-                        through <strong>exploratory analysis (EDA)</strong>, to a final
-                        <strong>report with actionable recommendations</strong> your team can act on.
-                        <br><br>
-                        <span class="service-highlight">Clean data + insights + next steps</span>
-                    </p>
-                    </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-cogs"></i></div>
-                    <h3 class="service-title" data-i18n="services.s3.title">Google Sheets & Apps Script</h3>
-                    <p class="service-description" data-i18n-html="services.s3.desc">
-                        Custom <strong>business tools built inside Google Workspace</strong> —
-                        automated reports, data entry forms, approval workflows, notifications,
-                        and any internal tool your team needs.
-                        <br><br>
-                        <span class="service-highlight">Built around how your team works</span>
-                    </p>
-                </div>
-            </div>
-            </section>
-
-        <!-- =========================
-             How I Work (Process)
-             ========================= -->
-        <section id="process" class="section">
-            <h2 class="section-title" data-i18n="process.title">How I Work</h2>
-            <div class="process-grid">
-                <div class="process-step">
-                    <span class="step-number">01</span>
-                    <h3 data-i18n="process.s1.title">Discovery Call</h3>
-                    <p data-i18n="process.s1.desc">Understand your business, your data, and the decisions you actually need to make.</p>
-                </div>
-                <div class="process-step">
-                    <span class="step-number">02</span>
-                    <h3 data-i18n="process.s2.title">Data Audit</h3>
-                    <p data-i18n="process.s2.desc">Clean, validate, and structure your data — or tell you honestly if it's not ready yet.
-                    </p>
-                </div>
-                <div class="process-step">
-                    <span class="step-number">03</span>
-                    <h3 data-i18n="process.s3.title">Analysis & Build</h3>
-                    <p data-i18n="process.s3.desc">Build dashboards, models, or automation with clear checkpoints at every stage.</p>
-                </div>
-                <div class="process-step">
-                    <span class="step-number">04</span>
-                    <h3 data-i18n="process.s4.title">Delivery & Handoff</h3>
-                    <p data-i18n="process.s4.desc">You get the deliverable + a walkthrough session + documentation you can keep.</p>
+                    <ul class="tools" aria-label="Tools">
+                        <li>Power BI</li><li>DAX</li><li>Excel</li><li>Power Query</li><li>SQL</li><li>Python</li><li>Google Sheets</li><li>Apps Script</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- =========================
-             Skills Section
-             ========================= -->
-        <section id="skills" class="section">
-            <h2 class="section-title" data-i18n="skills.title">My Skills</h2>
+        <!-- ===================== Beyond dashboards ===================== -->
+        <section class="sec" id="beyond">
+            <div class="wrap">
+                <article class="feature">
+                    <img src="images/NeuroWheel_cover.jpg" alt="NeuroWheel: a brain-controlled wheelchair using EEG" loading="lazy" width="736" height="523">
+                    <div class="feature-body">
+                        <span class="badge"><i class="fas fa-trophy" aria-hidden="true"></i> <span data-i18n="nw.badge">First place, company track · DEPI</span></span>
+                        <h2 data-i18n="nw.title">NeuroWheel: a wheelchair you steer with your brain</h2>
+                        <p data-i18n="nw.d">I built a brain-computer interface that reads EEG signals and uses deep learning to detect movement intent, reaching 90% accuracy. It ranked first in the company track of the Digital Egypt Pioneers program and won a cash award.</p>
+                        <ul class="tools">
+                            <li>Python</li><li>TensorFlow</li><li>Scikit-learn</li><li>EEG</li>
+                        </ul>
+                        <div class="proj-actions">
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/AymanRezk2/BCI-Intent-Detection" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="nw.gh">View code</span></a>
+                            <a class="btn-link" href="assets/Certificates/DEPI_Best_Project.jpeg" target="_blank" rel="noopener"><i class="fas fa-award" aria-hidden="true"></i> <span data-i18n="nw.cert">Award certificate</span></a>
+                        </div>
+                    </div>
+                </article>
 
-            <div class="skills-category">
-                <h3 class="skills-category-title" data-i18n="skills.cat1">Programming Languages</h3>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="fab fa-python skill-icon"></i>
-                        <span class="skill-name">Python</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-database skill-icon"></i>
-                        <span class="skill-name">SQL</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-code skill-icon"></i>
-                        <span class="skill-name">Apps Script (JS)</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fab fa-r-project skill-icon"></i>
-                        <span class="skill-name">R (basic)</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-category">
-                <h3 class="skills-category-title" data-i18n="skills.cat2">Libraries & Frameworks</h3>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="fas fa-robot skill-icon"></i>
-                        <span class="skill-name">Scikit-learn</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-chart-bar skill-icon"></i>
-                        <span class="skill-name">Matplotlib</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-chart-pie skill-icon"></i>
-                        <span class="skill-name">Seaborn</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-cogs skill-icon"></i>
-                        <span class="skill-name">Pandas & NumPy</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-category">
-                <h3 class="skills-category-title" data-i18n="skills.cat3">Tools & Platforms</h3>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="fas fa-chart-line skill-icon"></i>
-                        <span class="skill-name">Power BI</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-file-excel skill-icon"></i>
-                        <span class="skill-name">Excel</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-table skill-icon"></i>
-                        <span class="skill-name">Google Sheets</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-book skill-icon"></i>
-                        <span class="skill-name">Jupyter Notebook</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fab fa-github skill-icon"></i>
-                        <span class="skill-name">Git & GitHub</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-category">
-                <h3 class="skills-category-title" data-i18n="skills.cat4">Communication & Business Skills</h3>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="fas fa-chalkboard-teacher skill-icon"></i>
-                        <span class="skill-name" data-i18n="skills.presentation">Presentation & Storytelling</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-lightbulb skill-icon"></i>
-                        <span class="skill-name" data-i18n="skills.problem">Problem Solving</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-search-dollar skill-icon"></i>
-                        <span class="skill-name" data-i18n="skills.opportunity">Opportunity Analysis</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-users skill-icon"></i>
-                        <span class="skill-name" data-i18n="skills.collab">Collaboration & Teamwork</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-balance-scale skill-icon"></i>
-                        <span class="skill-name" data-i18n="skills.decision">Decision Support</span>
-                    </div>
+                <div class="gh">
+                    <h3 data-i18n="gh.title">More data science work on GitHub</h3>
+                    <ul>
+                        <li><a href="https://github.com/AymanRezk2/50_Startups_Liner_regration" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="gh.1">50 Startups: profit regression</span></a></li>
+                        <li><a href="https://github.com/AymanRezk2/car-insurance-claim-EDA" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="gh.2">Car insurance claims: exploratory analysis</span></a></li>
+                        <li><a href="https://github.com/AymanRezk2/student-performance-analysis-prediction" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="gh.3">Student performance: analysis and prediction</span></a></li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- =========================
-             Certifications Section
-             ========================= -->
-        <section id="certifications" class="section">
-            <h2 class="section-title" data-i18n="certs.title">Certifications & Awards</h2>
-            <div class="certs-grid">
-        
-                <a href="assets/Certificates/DEPI.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-trophy"></i></div>
-                    <h4 data-i18n="certs.c1.title">Top 1 Project — DEPI</h4>
-                    <p data-i18n="certs.c1.desc">Microsoft AI & Data Science Track</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/1_gooel.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-brain"></i></div>
-                    <h4 data-i18n="certs.c2.title">Data — Google</h4>
-                    <p data-i18n="certs.c2.desc">Foundations: Data, Data, Everywhere</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/NTI.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-chart-line"></i></div>
-                    <h4 data-i18n="certs.c3.title">Data Analysis — NTI</h4>
-                    <p data-i18n="certs.c3.desc">National Telecommunication Institute</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/MIAM.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-database"></i></div>
-                    <h4 data-i18n="certs.c4.title">Data Science — MAIM</h4>
-                    <p data-i18n="certs.c4.desc">Graduated 70/70</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/sql_basic certificate.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-                    <h4 data-i18n="certs.c5.title">SQL Basic</h4>
-                    <p data-i18n="certs.c5.desc">HackerRank Certification</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/Intro_SQL.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-code"></i></div>
-                    <h4 data-i18n="certs.c6.title">Introduction to SQL</h4>
-                    <p data-i18n="certs.c6.desc">DataCamp / Online Course</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/Freelancing from Scratch.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
-                    <h4 data-i18n="certs.c7.title">Freelancing from Scratch</h4>
-                    <p data-i18n="certs.c7.desc">Freelancing Basics</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/Freelancing Intermediate.pdf" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
-                    <h4 data-i18n="certs.c8.title">Freelancing Intermediate</h4>
-                    <p data-i18n="certs.c8.desc">Freelance Business Model</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-                <a href="assets/Certificates/ITIDA Gigs.jpg" target="_blank" rel="noopener" class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-award"></i></div>
-                    <h4 data-i18n="certs.c9.title">ITIDA Gigs</h4>
-                    <p data-i18n="certs.c9.desc">3-month freelance training program</p>
-                    <span class="cert-link" data-i18n="certs.view">View Certificate <i class="fas fa-external-link-alt"></i></span>
-                </a>
-        
-            </div>
-        </section>
-        
-        <!-- =========================
-             Learning Section
-             ========================= -->
-        <section id="learning" class="section">
-            <h2 class="section-title" data-i18n="learning.title">What I'm Learning</h2>
-            <div class="learning-grid">
-                <div class="learning-card">
-                    <div class="learning-icon"><i class="fas fa-chart-line"></i></div>
-                    <div class="learning-info">
-                        <h3 data-i18n="learning.l1.title">Advanced Data Storytelling</h3>
-                        <p data-i18n="learning.l1.desc">Sharpening how I frame findings for leadership — using visuals, context, and narrative
-                            structure to move from "what happened" to "what we should do next".</p>
-                    </div>
-                </div>
-                <div class="learning-card">
-                    <div class="learning-icon"><i class="fas fa-database"></i></div>
-                    <div class="learning-info">
-                        <h3 data-i18n="learning.l2.title">SQL & Data Warehousing</h3>
-                        <p data-i18n="learning.l2.desc">Deepening expertise in writing efficient SQL, working with relational models, and
-                            connecting analytical workflows to production-grade data sources.</p>
-                    </div>
-                </div>
-                <div class="learning-card">
-                    <div class="learning-icon"><i class="fas fa-cogs"></i></div>
-                    <div class="learning-info">
-                        <h3 data-i18n="learning.l3.title">Advanced Apps Script</h3>
-                        <p data-i18n="learning.l3.desc">Building more complex Google Workspace automations — connecting Sheets, Gmail, Calendar,
-                            Drive, and external APIs into seamless workflows.</p>
-                        </div>
-                        </div>
-                        </div>
-                        </section>
-
-        <!-- =========================
-             Experience Section
-             ========================= -->
-        <section id="experience" class="section">
-            <h2 class="section-title" data-i18n="exp.title">Experience & Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-item-content">
-                        <h3 data-i18n="exp.e1.title">Freelance Data Analyst</h3>
-                        <p>Freelancer · Freelance</p>
-                        <span>Jun 2024 – Present · Remote</span>
-                        <p data-i18n-html="exp.e1.desc">
-                            • Delivered <strong>25+ data analysis projects</strong> for small businesses using Python, Power BI, and Excel.<br>
-                            • Built <strong>interactive Power BI dashboards</strong> to track KPIs and support business decisions.<br>
-                            • <strong>Automated data reporting processes</strong>, reducing manual effort by up to <strong>70%</strong>.
-                        </p>
-                    </div>
-                    <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
-                    </div>
-<div class="timeline-item">
-    <div class="timeline-item-content">
-                        <h3 data-i18n="exp.e2.title">Freelance Data Analysis Coach</h3>
-                        <p>Freelance Yard · Freelance</p>
-                        <span>Apr 2026 – Aug 2026 · Remote</span>
-                        <p data-i18n-html="exp.e2.desc">
-                            Mentored a cohort of <strong>66 students</strong> on starting and growing in the data analysis freelancing industry
-                            — covering portfolio building, market-ready skills, and client communication.
-                        </p>
-                        </div>
-                        <div class="timeline-icon"><i class="fas fa-chalkboard-teacher"></i></div>
-                        </div>
-<div class="timeline-item">
-    <div class="timeline-item-content">
-                        <h3 data-i18n="exp.e3.title">Payroll Analyst Intern</h3>
-                        <p>GBE · Internship</p>
-                        <span>Apr 2026 · Alexandria, Egypt</span>
-                        <p data-i18n-html="exp.e3.desc">
-                            • Gained understanding of Payroll fundamentals and key KPIs.<br>
-                            • <strong>Automated an Excel-based payroll review process</strong>, reducing processing time from <strong>15 min → 2
-                                min (~87%)</strong>.
-                        </p>
-                    </div>
-                    <div class="timeline-icon"><i class="fas fa-calculator"></i></div>
+        <!-- ===================== Background (experience + certificates) ===================== -->
+        <section class="sec" id="background">
+            <div class="wrap bg-grid">
+                <div>
+                    <h2 data-i18n="exp.title">Experience</h2>
+                    <ol class="timeline">
+                        <li>
+                            <time data-i18n="e7.date">Oct 2026 – Present</time>
+                            <h3 data-i18n="e7.t">Freelance Trainer, NOVA MIND</h3>
+                            <span class="depi-highlight" data-i18n="e7.depi">DEPI · Round 5</span>
+                            <p data-i18n="e7.d">Trained 40+ students to start freelancing across different fields, covering portfolio development, market-ready skills, and client communication while encouraging them to try freelancing and overcome the fear of getting started.</p>
+                        </li>
+                        <li>
+                            <time data-i18n="e1.date">Jun 2024 – Present</time>
+                            <h3 data-i18n="e1.t">Freelance data analyst</h3>
+                            <p data-i18n="e1.d">25+ analysis projects for small businesses in Python, Power BI and Excel. Interactive KPI dashboards, and reporting automation that cut manual effort by up to 70%.</p>
+                        </li>
+                        <li>
+                            <time data-i18n="e2.date">Apr 2026 – Aug 2026</time>
+                            <h3 data-i18n="e2.t">Freelance Trainer in Data Analysis, Freelance Yard</h3>
+                            <span class="depi-highlight" data-i18n="e2.depi">DEPI · Round 4</span>
+                            <p data-i18n="e2.d">Trained 65+ students to start freelancing in data analysis: portfolio development, market-ready skills, and client communication.</p>
+                        </li>
+                        <li>
+                            <time data-i18n="e3.date">Apr 2026</time>
+                            <h3 data-i18n="e3.t">Payroll analyst intern, GBE</h3>
+                            <p data-i18n="e3.d">Automated an Excel payroll review and cut processing time from 15 minutes to 2 (about 87%).</p>
+                        </li>
+                        <li>
+                            <time data-i18n="e4.date">Oct 2025 – Dec 2025</time>
+                            <h3 data-i18n="e4.t">Data analyst intern, NTI</h3>
+                            <p data-i18n="e4.d">Hands-on training in Excel, SQL and Power BI on real-world data, building dashboards and extracting insights.</p>
+                        </li>
+                        <li>
+                            <time data-i18n="e5.date">Jun 2025 – Dec 2025</time>
+                            <h3 data-i18n="e5.t">AI and data science trainee, DEPI</h3>
+                            <p data-i18n="e5.d">Microsoft Machine Learning Engineer track of the Digital Egypt Pioneers Initiative. Built NeuroWheel and ranked first in the company track.</p>
+                        </li>
+                        <li>
+                            <time data-i18n="e6.date">2022 – Jun 2026</time>
+                            <h3 data-i18n="e6.t">B.Sc. in Data Science</h3>
+                            <p data-i18n="e6.d">Faculty of Computers and Data Science, Alexandria University. Overall grade: Excellent.</p>
+                        </li>
+                    </ol>
+                    <a class="btn btn-ghost" href="assets/AymanRezkCV.pdf" target="_blank" rel="noopener"><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="exp.cv">Download CV</span></a>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-item-content">
-                        <h3 data-i18n="exp.e4.title">Data Analyst Intern</h3>
-                        <p>National Telecommunication Institute (NTI)</p>
-                        <span>Oct 2025 – Dec 2025</span>
-                        <p data-i18n-html="exp.e4.desc">
-                            • Hands-on Data Analysis training focused on real-world applications.<br>
-                            • Worked extensively with <strong>Excel, SQL, and Power BI</strong> to build dashboards and extract actionable
-                            insights.
-                        </p>
-                    </div>
-                    <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-item-content">
-                        <h3 data-i18n="exp.e5.title">Microsoft AI & Data Science Trainee</h3>
-                        <p>Digital Egypt Pioneers Initiative (DEPI)</p>
-                        <span>Jun 2025 – Dec 2025</span>
-                        <p data-i18n-html="exp.e5.desc">
-                            • Built a Brain-Computer Interface (BCI) project "NeuroWheel" using EEG signals + Deep Learning with <strong>90%
-                                accuracy</strong>.<br>
-                            • <strong>Ranked Top 1 project</strong> in the company track and received a monetary award.
-                        </p>
-                    </div>
-                    <div class="timeline-icon"><i class="fas fa-brain"></i></div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-item-content">
-                        <h3 data-i18n="exp.e6.title">B.Sc. in Data Science</h3>
-                        <p>Faculty of Computers and Data Science, Alexandria University</p>
-                        <span>Sep 2022 – Jun 2026</span>
-                        <p data-i18n="exp.e6.desc">
-                            Specialized in data science, statistics, and machine learning — combining theory with practical analytics projects.
-                        </p>
-                    </div>
-                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
-                </div>
-                </div>
-
-            <div class="resume-download-btn">
-                <a href="assets/AymanRezkCV.pdf" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="exp.resume">
-                    <i class="fas fa-download"></i> Download Resume
-                </a>
-            </div>
-        </section>
-
-        <!-- =========================
-             Power BI Projects Section
-             ========================= -->
-        <section id="powerbi-projects" class="section animate-on-scroll">
-            <h2 class="section-title" data-i18n="proj.title">Power BI Dashboards</h2>
-            <div class="projects-grid">
-                <div class="project-card image-card">
-                    <div class="project-image">
-                        <img src="assets/PowerBI/3/Screenshot 2025-12-02 115842.png" alt="Project Health Scorecard dashboard" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="proj.p1.title">Project Health Scorecard</h3>
-                        <p class="project-description" data-i18n="proj.p1.desc">
-                            Built a Power BI dashboard to evaluate project health in Nigeria, tracking status, managers, budgets, and expenses.
-                        </p>
-                        <div class="project-links">
-                            <a href="assets/PowerBI/3/33.pbix" class="project-link" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> PBIX
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card image-card">
-                    <div class="project-image">
-                        <img src="assets/Sample - Superstore_Excel/summary.png" alt="Superstore Excel dashboard" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="proj.p2.title">Superstore Performance Excel</h3>
-                        <p class="project-description" data-i18n="proj.p2.desc">
-                            Built an Excel dashboard to analyze Superstore performance across sales, profit, geography, and customer segments.
-                        </p>
-                        <div class="project-links">
-                            <a href="assets/Sample - Superstore_Excel/Dashboard/Sample - Superstore_2.xlsx" class="project-link" target="_blank"
-                                rel="noopener">
-                                <i class="fas fa-download"></i> Excel
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card image-card">
-                    <div class="project-image">
-                        <img src="assets/PowerBI/Supermarket Sales/Screenshot.png" alt="Supermarket Sales Dashboard" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="proj.p3.title">Supermarket Sales Dashboard</h3>
-                        <p class="project-description" data-i18n="proj.p3.desc">
-                            Built a Power BI dashboard analyzing 3 months of sales across 3 branches, tracking transactions, customer segments,
-                            and time patterns.
-                        </p>
-                        <div class="project-links">
-                            <a href="assets/PowerBI/Supermarket Sales/Supermarket Sales.pbix" class="project-link" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> PBIX
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card image-card">
-                    <div class="project-image">
-                        <img src="assets/PowerBI/Parfiam_Noon/Screenshot.png" alt="Perfume Sales Dashboard" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="proj.p4.title">Perfume Sales Dashboard</h3>
-                        <p class="project-description" data-i18n="proj.p4.desc">
-                            Built a Power BI dashboard analyzing pricing, categories, brands, and discount impact.
-                        </p>
-                        <div class="project-links">
-                            <a href="assets/PowerBI/Parfiam_Noon/Perfume_Sales_Dashboard.pbix" class="project-link" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> PBIX
-                            </a>
-                        </div>
-                        </div>
-                        </div>
-
-                <div class="project-card image-card">
-                    <div class="project-image">
-                        <img src="assets/project_GPT_1/Screenshot.png" alt="Sales Overview Dashboard" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="proj.p5.title">Sales Overview Dashboard</h3>
-                        <p class="project-description" data-i18n="proj.p5.desc">
-                            Designed an executive sales overview consolidating KPIs, regional performance, and month-over-month trends.
-                        </p>
-                        <div class="project-links">
-                            <a href="assets/project_GPT_1/Sales_Overview_Dashboard.pbix" class="project-link" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> PBIX
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card image-card">
-                    <div class="project-image">
-                        <img src="assets/PowerBI/Final_DVIS/Screenshot.png" alt="Financial Sales Overview dashboard" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title" data-i18n="proj.p6.title">Financial Sales Overview</h3>
-                        <p class="project-description" data-i18n="proj.p6.desc">
-                            Created a financial performance dashboard covering sales, profit, customer segments, and yearly trends.
-                        </p>
-                        <div class="project-links">
-                            <a href="assets/PowerBI/Final_DVIS/Financial_Sales_Overview.pbix" class="project-link" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> PBIX
-                            </a>
-                        </div>
-                    </div>
+                <div>
+                    <h2 data-i18n="cert.title">Certificates</h2>
+                    <ul class="certs">
+                        <li><a href="assets/Certificates/DEPI_Best_Project.jpeg" target="_blank" rel="noopener"><b data-i18n="c11.t">Best Project: NeuroWheel</b><span data-i18n="c11.d">Certificate of Appreciation · Digital Egypt Pioneers</span></a></li>
+                        <li><a href="assets/Certificates/sql_basic_certificate.pdf" target="_blank" rel="noopener"><b data-i18n="c6.t">SQL (Basic)</b><span data-i18n="c6.d">HackerRank · Sep 2026</span></a></li>
+                        <li><a href="assets/Certificates/DEPI.pdf" target="_blank" rel="noopener"><b data-i18n="c1.t">AI and Data Science: Microsoft ML Engineer</b><span data-i18n="c1.d">Digital Egypt Pioneers · Jun–Dec 2025</span></a></li>
+                        <li><a href="assets/Certificates/NTI.pdf" target="_blank" rel="noopener"><b data-i18n="c2.t">Data Analysis: Skills for the Freelance Professional</b><span data-i18n="c2.d">NTI · 120 hrs · Score 85% · Oct–Dec 2025</span></a></li>
+                        <li><a href="assets/Certificates/MIAM.pdf" target="_blank" rel="noopener"><b data-i18n="c4.t">Data Science program</b><span data-i18n="c4.d">FCDS Summer Training, MAIM · Sep 2025</span></a></li>
+                        <li><a href="assets/Certificates/Intro_SQL.pdf" target="_blank" rel="noopener"><b data-i18n="c7.t">Introduction to SQL</b><span data-i18n="c7.d">DataCamp · Jun 2025</span></a></li>
+                        <li><a href="assets/Certificates/1_gooel.pdf" target="_blank" rel="noopener"><b data-i18n="c5.t">Foundations: Data, Data, Everywhere</b><span data-i18n="c5.d">Google via Coursera · Feb 2025</span></a></li>
+                        <li><a href="assets/Certificates/Freelancing_Intermediate.pdf" target="_blank" rel="noopener"><b data-i18n="c9.t">Freelancing Intermediate</b><span data-i18n="c9.d">ITIDA · 14 hrs · Jan 2025</span></a></li>
+                        <li><a href="assets/Certificates/Freelancing_from_Scratch.pdf" target="_blank" rel="noopener"><b data-i18n="c8.t">Freelancing from Scratch</b><span data-i18n="c8.d">ITIDA · 14 hrs · Jan 2025</span></a></li>
+                        <li><a href="assets/Certificates/Creativa_Bootcamp.pdf" target="_blank" rel="noopener"><b data-i18n="c3.t">Data Science Bootcamp</b><span data-i18n="c3.d">Creativa, ITIDA · 35 hrs · Sep 2024</span></a></li>
+                        <li><a href="assets/Certificates/ITIDA_Gigs.jpg" target="_blank" rel="noopener"><b data-i18n="c10.t">ITIDA Gigs</b><span data-i18n="c10.d">3-month freelance training program</span></a></li>
+                    </ul>
+                    <figure class="presenting">
+                        <img src="images/presenting.jpg" alt="Ayman presenting the Superstore dashboard to a class" loading="lazy" width="360" height="640">
+                        <figcaption data-i18n="exp.photo">Presenting the Superstore dashboard to a class</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
 
-        <!-- =========================
-             Projects Section (GitHub)
-             ========================= -->
-        <section id="projects" class="section animate-on-scroll">
-            <h2 class="section-title" data-i18n="github.title">Featured Coding Projects</h2>
-            <div class="projects-grid" id="github-projects-grid">
-                <!-- Projects loaded dynamically via JavaScript -->
-            </div>
-        </section>
-
-        <!-- =========================
-            Testimonials Section
-            ========================= -->
-        <section id="testimonials" class="section">
-            <h2 class="section-title" data-i18n="testi.title">Client Testimonials</h2>
-
-            <div class="testimonials-container">
-                <!-- Maryam -->
-                <div class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
-                    <div class="testimonial-content">
-                        <p class="testimonial-original" data-testi="1"></p>
-                        <p class="testimonial-translation" data-testi-trans="1"></p>
-                    </div>
-                    <div class="testimonial-author">
-                        <span class="author-avatar" aria-hidden="true">👩🏻</span>
-                        <div class="author-info">
-                            <span class="author-name">Maryam A.</span>
-                            <span class="author-role">Khamsat Client</span>
-                        </div>
-                    </div>
+        <!-- ===================== FAQ ===================== -->
+        <section class="sec" id="faq">
+            <div class="wrap faq-wrap">
+                <div class="sec-head">
+                    <h2 data-i18n="faq.title">Before you message me</h2>
+                    <p data-i18n="faq.sub">The questions clients ask most.</p>
                 </div>
-
-                <!-- Eissa -->
-                <div class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
-                    <div class="testimonial-content">
-                        <p class="testimonial-original" data-testi="2"></p>
-                        <p class="testimonial-translation" data-testi-trans="2"></p>
-                    </div>
-                    <div class="testimonial-author">
-                        <span class="author-avatar" aria-hidden="true">👨🏻</span>
-                        <div class="author-info">
-                            <span class="author-name">Eissa A.</span>
-                            <span class="author-role">Khamsat Client</span>
-                        </div>
-                        </div>
-                        </div>
-
-                <!-- Noor -->
-                <div class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
-                    <div class="testimonial-content">
-                        <p class="testimonial-original" data-testi="3"></p>
-                        <p class="testimonial-translation" data-testi-trans="3"></p>
-                    </div>
-                    <div class="testimonial-author">
-                        <span class="author-avatar" aria-hidden="true">👩🏻</span>
-                        <div class="author-info">
-                            <span class="author-name">Noor M.</span>
-                            <span class="author-role">Khamsat Client</span>
-                        </div>
-                    </div>
-                    </div>
-
-                <!-- Ammar -->
-                <div class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
-                    <div class="testimonial-content">
-                        <p class="testimonial-original" data-testi="4"></p>
-                        <p class="testimonial-translation" data-testi-trans="4"></p>
-                    </div>
-                    <div class="testimonial-author">
-                        <span class="author-avatar" aria-hidden="true">👨🏻</span>
-                        <div class="author-info">
-                            <span class="author-name">Ammar A.</span>
-                            <span class="author-role">Khamsat Client</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Bishoy -->
-                <div class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
-                    <div class="testimonial-content">
-                        <p class="testimonial-original" data-testi="5"></p>
-                        <p class="testimonial-translation" data-testi-trans="5"></p>
-                    </div>
-                    <div class="testimonial-author">
-                        <span class="author-avatar" aria-hidden="true">👨🏻</span>
-                        <div class="author-info">
-                            <span class="author-name">Bishoy Y.</span>
-                            <span class="author-role">Khamsat Client</span>
-                        </div>
-                    </div>
-                    </div>
-
-                <!-- Riyad -->
-                <div class="testimonial-card">
-                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
-                    <div class="testimonial-content">
-                        <p class="testimonial-original" data-testi="6"></p>
-                        <p class="testimonial-translation" data-testi-trans="6"></p>
-                        </div>
-                    <div class="testimonial-author">
-                        <span class="author-avatar" aria-hidden="true">👨🏻‍🦱</span>
-                        <div class="author-info">
-                            <span class="author-name">Riyad A.</span>
-                            <span class="author-role">Khamsat Client</span>
-                        </div>
-                    </div>
+                <div class="faq">
+                    <details>
+                        <summary data-i18n="fq1">How fast will I get my dashboard?</summary>
+                        <p data-i18n="fa1">Most dashboards take 3–7 days, depending on how clean your data is. I confirm the timeline after looking at a sample of your file.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="fq2">What do I need to send?</summary>
+                        <p data-i18n="fa2">Your data as Excel, CSV or Google Sheets, and 3–5 questions you want it to answer. If you only have a rough idea, we shape it together on the free 15-minute call.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="fq3">Can I share a sample instead of the full data?</summary>
+                        <p data-i18n="fa3">Yes. Send an anonymised sample if you prefer. I only need enough rows to design and test the dashboard.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="fq4">Can I order through Khamsat?</summary>
+                        <p data-i18n="fa4">Yes. Most of my clients order through Khamsat, where you can read all 14 reviews. You can also start here on WhatsApp.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="fq5">Do you build in Arabic and English?</summary>
+                        <p data-i18n="fa5">Both. Dashboards can be right-to-left in Arabic or left-to-right in English. I've worked with clients in Saudi Arabia, Oman, Egypt and Norway.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="fq6">What if I want changes?</summary>
+                        <p data-i18n="fa6">I share the work at checkpoints during the build, so changes happen early. I'm happy to adjust things as we go.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="fq7">Which tools do you use?</summary>
+                        <p data-i18n="fa7">Power BI (DAX and Power Query), Excel, SQL, Python, and Google Sheets with Apps Script. I pick whichever fits what you already use.</p>
+                    </details>
                 </div>
             </div>
         </section>
 
-        <!-- =========================
-             Contact + Final CTA (Merged)
-             ========================= -->
-        <section id="contact" class="section animate-on-scroll">
-            <h2 class="section-title" data-i18n="contact.title">Let's Work Together</h2>
-            
-            <div class="contact-merged">
-                <div class="contact-main">
-                    <h3 data-i18n="contact.heading">Ready to Turn Your Data into Decisions?</h3>
-                    <p data-i18n-html="contact.desc">
-                        Have a dataset, a reporting challenge, or a business question you want to explore?
-                        Share the context, and I'll help you uncover the story behind the numbers —
-                        <strong>tailored to your business</strong>.
-                    </p>
-            
-                    <div class="contact-cta-buttons">
-                        <a href="https://wa.me/201279496786?text=Hi%20Ayman%2C%20I%27d%20like%20to%20discuss%20a%20data%20project"
-                            target="_blank" rel="noopener" class="btn btn-primary">
-                            <i class="fab fa-whatsapp"></i>
-                            <span data-i18n="contact.whatsapp">Chat on WhatsApp</span>
-                        </a>
-                        <a href="mailto:aymanrizk83@gmail.com" class="btn btn-secondary">
-                            <i class="fas fa-envelope"></i>
-                            <span data-i18n="contact.email">Send Email</span>
-                        </a>
-                    </div>
-            
-                    <p class="contact-promise" data-i18n="contact.promise">
-                        ✓ Free 15-min consultation · ✓ Response within 2 hours
-                    </p>
-            
-                    <div class="contact-details">
-                        <p>
-                            <i class="fas fa-envelope" aria-hidden="true"></i>
-                            <strong data-i18n="contact.emailLabel">Email:</strong>
-                            <a href="mailto:aymanrizk83@gmail.com">aymanrizk83@gmail.com</a>
-                        </p>
-                        <p>
-                            <i class="fas fa-phone" aria-hidden="true"></i>
-                            <strong data-i18n="contact.phoneLabel">Phone:</strong>
-                            <a href="tel:+201279496786">+20 127 949 6786</a>
-                        </p>
-                        <p>
-                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-                            <strong data-i18n="contact.locationLabel">Location:</strong>
-                            <span data-i18n="contact.location">Alexandria, Egypt</span>
-                        </p>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://github.com/AymanRezk2" target="_blank" class="social-link" aria-label="GitHub" rel="noopener">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/aymanrezk" target="_blank" class="social-link" aria-label="LinkedIn"
-                            rel="noopener">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://www.tiktok.com/@_ayman_rezk?is_from_webapp=1&sender_device=pc" target="_blank" class="social-link"
-                            aria-label="TikTok" rel="noopener">
-                            <i class="fab fa-tiktok"></i>
-                        </a>
-                    </div>
+        <!-- ===================== Contact ===================== -->
+        <section class="sec contact" id="contact">
+            <div class="wrap contact-grid">
+                <div class="contact-copy">
+                    <h2 data-i18n="ct.title">Tell me what you need</h2>
+                    <p data-i18n="ct.sub">Fill this in and it opens a ready-to-send WhatsApp message to me. I'll reply with questions, a timeline and next steps. The first 15-minute call is free.</p>
+                    <ul class="direct">
+                        <li><a id="ct-wa" href="https://wa.me/201279496786" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> <span>+20 127 949 6786</span></a></li>
+                        <li><a href="https://khamsat.com/user/ayman_rezk" target="_blank" rel="noopener"><i class="fas fa-star" aria-hidden="true"></i> <span data-i18n="ct.khamsat">Order on Khamsat</span></a></li>
+                        <li><a href="mailto:aymanrizk83@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> <span>aymanrizk83@gmail.com</span></a></li>
+                        <li><a href="https://www.linkedin.com/in/aymanrezk" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> <span>LinkedIn</span></a></li>
+                        <li><span><i class="fas fa-location-dot" aria-hidden="true"></i> <span data-i18n="ct.loc">Alexandria, Egypt · works remotely</span></span></li>
+                    </ul>
                 </div>
+
+                <form class="brief" id="brief" novalidate>
+                    <div class="field">
+                        <label for="f-name" data-i18n="fm.name">Your name</label>
+                        <input id="f-name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="f-service" data-i18n="fm.service">What do you need?</label>
+                        <select id="f-service" name="service">
+                            <option value="dashboard" data-i18n="fm.s1">A Power BI or Excel dashboard</option>
+                            <option value="analysis" data-i18n="fm.s2">Data analysis and a report</option>
+                            <option value="automation" data-i18n="fm.s3">Google Sheets / Apps Script automation</option>
+                            <option value="unsure" data-i18n="fm.s4">Not sure yet</option>
+                        </select>
+                    </div>
+                    <div class="row2">
+                        <div class="field">
+                            <label for="f-data" data-i18n="fm.data">Where is your data?</label>
+                            <select id="f-data" name="data">
+                                <option value="excel" data-i18n="fm.d1">Excel or CSV files</option>
+                                <option value="sheets" data-i18n="fm.d2">Google Sheets</option>
+                                <option value="db" data-i18n="fm.d3">A database or system export</option>
+                                <option value="unsure" data-i18n="fm.d4">Not sure</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="f-when" data-i18n="fm.when">When do you need it?</label>
+                            <select id="f-when" name="when">
+                                <option value="asap" data-i18n="fm.w1">As soon as possible</option>
+                                <option value="week" data-i18n="fm.w2">Within a week</option>
+                                <option value="weeks" data-i18n="fm.w3">In 2 weeks or more</option>
+                                <option value="flex" data-i18n="fm.w4">I'm flexible</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="f-msg" data-i18n="fm.msg">What should the dashboard answer? (optional)</label>
+                        <textarea id="f-msg" name="msg" rows="4" data-i18n-attr="placeholder:fm.ph" placeholder="Example: which products lose money, and which branch is slowest?"></textarea>
+                    </div>
+                    <p class="form-err" id="f-err" role="alert" hidden data-i18n="fm.err">Please add your name so I know who to reply to.</p>
+                    <div class="form-actions">
+                        <button class="btn btn-primary btn-lg" type="submit"><i class="fab fa-whatsapp" aria-hidden="true"></i> <span data-i18n="fm.send">Send on WhatsApp</span></button>
+                        <button class="btn-link" type="button" id="f-mail"><i class="fas fa-envelope" aria-hidden="true"></i> <span data-i18n="fm.mail">Send by email instead</span></button>
+                    </div>
+                </form>
             </div>
         </section>
     </main>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/201279496786?text=Hi%20Ayman%2C%20I%27d%20like%20to%20discuss%20a%20data%20project"
-        class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact me on WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-        <span class="whatsapp-tooltip" data-i18n="whatsapp.tooltip">Chat with me</span>
-    </a>
-    
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-brand">
-                <a href="#hero" class="logo">Ayman Rezk</a>
-                <p data-i18n="footer.tagline">Turning business data into tools that work.</p>
-                </div>
-            <div class="footer-links">
-                <h4 data-i18n="footer.quickLinks">Quick Links</h4>
-                <a href="#about" data-i18n="nav.about">About</a>
-                <a href="#services" data-i18n="nav.services">Services</a>
-                <a href="#powerbi-projects" data-i18n="nav.projects">Projects</a>
-                <a href="#experience" data-i18n="nav.experience">Experience</a>
-                <a href="#contact" data-i18n="nav.contact">Contact</a>
-            </div>
-            <div class="footer-social">
-                <h4 data-i18n="footer.connect">Connect</h4>
-                <a href="https://github.com/AymanRezk2" target="_blank" rel="noopener">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/aymanrezk" target="_blank" rel="noopener">
-                    <i class="fab fa-linkedin-in"></i> LinkedIn
-                </a>
-                <a href="https://www.tiktok.com/@_ayman_rezk?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">
-                    <i class="fab fa-tiktok"></i> TikTok
-                </a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; <span id="current-year"></span> Ayman Rezk. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <footer class="footer">
+        <div class="wrap foot-in">
+            <p>&copy; <span id="year">2026</span> Ayman Rezk. <span data-i18n="foot.rights">All rights reserved.</span></p>
+            <ul>
+                <li><a href="https://github.com/AymanRezk2" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/aymanrezk" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                <li><a href="https://www.tiktok.com/@_ayman_rezk" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a></li>
+                <li><a href="https://khamsat.com/user/ayman_rezk" target="_blank" rel="noopener" aria-label="Khamsat"><i class="fas fa-star"></i></a></li>
+            </ul>
         </div>
     </footer>
 
-    <a href="#hero" class="scroll-to-top" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-    </a>
+    <!-- Mobile sticky action bar -->
+    <div class="dock" id="dock">
+        <a class="btn btn-primary" id="dock-wa" target="_blank" rel="noopener"
+            href="https://wa.me/201279496786?text=Hi%20Ayman%2C%20I%27d%20like%20to%20discuss%20a%20data%20project"><i class="fab fa-whatsapp" aria-hidden="true"></i> <span data-i18n="dock.wa">WhatsApp</span></a>
+        <a class="btn btn-ghost" href="#contact" data-i18n="dock.brief">Send a brief</a>
+    </div>
 
-    <!-- External JavaScript -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <!-- Lightbox -->
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Dashboard preview" hidden>
+        <button class="lb-close" type="button" id="lb-close" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+        <button class="lb-nav lb-prev" type="button" id="lb-prev" aria-label="Previous page"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+        <figure>
+            <img id="lb-img" alt="">
+            <figcaption><span id="lb-title"></span> <span id="lb-pos"></span></figcaption>
+        </figure>
+        <button class="lb-nav lb-next" type="button" id="lb-next" aria-label="Next page"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+    </div>
+
+    <!-- three.js: cdnjs first, jsDelivr as backup. The page works without it. -->
+    <script>
+        (function () {
+            var sceneLoaded = false;
+            function ready() {
+                if (sceneLoaded) return;
+                sceneLoaded = true;
+                var scene = document.createElement('script');
+                scene.src = 'scene.js';
+                scene.onerror = function () { console.error('Unable to load the 3D scene.'); };
+                document.body.appendChild(scene);
+            }
+            var s = document.createElement('script');
+            s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+            s.async = true; s.onload = ready;
+            s.onerror = function () {
+                var t = document.createElement('script');
+                t.src = 'https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js';
+                t.async = true; t.onload = ready;
+                t.onerror = function () { console.error('Three.js failed to load from both CDNs.'); };
+                document.head.appendChild(t);
+            };
+            document.head.appendChild(s);
+        })();
+    </script>
     <script src="script.js"></script>
 </body>
 

@@ -1,0 +1,39 @@
+# Ayman Rezk — Data Analyst Portfolio
+
+> Bilingual portfolio for Ayman Rezk, a data analyst in Alexandria, Egypt. He builds Power BI and Excel dashboards, performs data analysis, and automates business workflows with Google Sheets and Apps Script.
+
+Portfolio: https://aymanrezk2.github.io/data-portfolio/
+CV: https://aymanrezk2.github.io/data-portfolio/assets/AymanRezkCV.pdf
+GitHub: https://github.com/AymanRezk2
+Khamsat profile and reviews: https://khamsat.com/user/ayman_rezk
+LinkedIn: https://www.linkedin.com/in/aymanrezk
+Contact: aymanrizk83@gmail.com
+
+## Services
+
+- Interactive Power BI and Excel dashboards in Arabic or English.
+- Data cleaning, exploratory analysis, and reporting with Python, SQL, and Excel.
+- Business workflow systems and automation using Google Sheets and Apps Script.
+- Projects include a walkthrough and working files; dashboard delivery is usually 3–7 days, depending on the data and scope.
+
+## Selected portfolio projects
+
+- Task execution monitoring: Arabic Power BI report tracking 80 tasks, delays, completion, and planning accuracy.
+- Project portfolio health: Power BI report covering 25 projects across 8 health facilities.
+- Inventory and expiry control: Arabic Power BI dashboard for stock levels and expiration dates.
+- Everest Group financial analytics: Python data cleaning and Power BI financial reporting.
+- Superstore: three-page Excel dashboard for sales, profit, geography, and customer segments.
+- Additional Power BI work covers supermarket sales, perfume sales, sales overview, and real estate listings.
+- NeuroWheel: award-winning brain-computer interface project using EEG and machine learning; details and code are linked from the portfolio.
+
+## About Ayman
+
+Ayman Rezk is a data analyst and B.Sc. Data Science graduate of Alexandria University. His portfolio describes work with clients in Egypt, Saudi Arabia, Oman, and Norway, and experience with Power BI, DAX, Excel, Power Query, SQL, Python, Google Sheets, and Apps Script.
+
+## Arabic summary
+
+أيمن رزق محلل بيانات من الإسكندرية، مصر. يقدم خدمات تصميم داشبوردات Power BI وExcel بالعربية والإنجليزية، وتحليل وتنظيف البيانات باستخدام Python وSQL وExcel، وأتمتة أنظمة الأعمال باستخدام Google Sheets وApps Script. يضم معرض أعماله مشاريع للمبيعات والمخزون ومتابعة المهام والصحة المالية للمشاريع. عادةً يستغرق تسليم الداشبورد من 3 إلى 7 أيام حسب البيانات ونطاق المشروع.
+
+## More information
+
+See the portfolio for project details, dashboard previews and files, client reviews, certificates, and contact options: https://aymanrezk2.github.io/data-portfolio/

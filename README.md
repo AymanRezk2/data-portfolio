@@ -8,6 +8,7 @@ Live: https://aymanrezk2.github.io/data-portfolio/
 - `style.css` — design tokens at the top (`:root`), light/dark themes, RTL-safe (logical properties).
 - `script.js` — language, theme, nav, project filter, lightbox, brief form (opens WhatsApp / email).
 - `scene.js` — Three.js r128 background (bars form waves, a donut ring, a growth staircase as you scroll). Loaded from cdnjs, jsDelivr as backup. The site works if it fails.
+- `llms.txt` — concise English and Arabic portfolio summary with links, intended to help AI tools understand the site. It does not guarantee inclusion in AI answers.
 - `assets/projects/<name>/` — dashboard screenshots + downloadable `.pbix` / `.xlsx`.
 - `assets/Certificates/` — certificate PDFs and images. `images/` — photos and social preview.
 
